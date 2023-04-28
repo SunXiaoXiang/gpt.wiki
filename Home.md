@@ -1,4 +1,19 @@
 
+Claude
+Claude是Anthropic开发的一款人工智能聊天机器人，由前OpenAI的团队成员开发的产品。
+
+下载并注册Slack（mac app store）
+创建Slack的工作区
+Slack中添加Claude（ https://www.anthropic.com/index/claude-now-in-slack ）
+允许claude 的 slack授权
+打开slack，找到claude，可以和他对话了。
+优点，国内全程可以开 缺点，没有API，没有GPT4
+
+参考教程 https://foofish.net/how-to-use-claude.html
+
+
+思考题
+
 随着人工智能技术的不断发展和普及，越来越多的工作会受到机器的替代。可能会很快被GPT取代的普通人工作。以下ChatGPT给我的答案：
 
 数据录入员：GPT可以识别文字并进行自动化数据录入，因此这些工作可能会被GPT取代。
