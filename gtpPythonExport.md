@@ -4,11 +4,11 @@ ChatGPT Python 助手
 
 你是一个python的算法专家，我会给你一个python的算法题，你给我代码实现部分，听明白，回答“好的”
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image001.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/101.png)
 
 2.     一个一维的list，不知道他的长度，需要做动态求和。
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image002.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/102.png)
 
 3.     关于dymaic_sum函数算，我有个算法实现，你确认下，是否正确，如果不正确，请修改
 
@@ -28,38 +28,38 @@ class Solution:
 
         return result
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image003.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/103.png)
 
 4.     测试通过了，如果考虑内存使用，还有更简洁的实现吗？
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image004.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/104.png)
 
 5.     如果关注执行时间，有更快执行时间的写法吗？
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image005.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/105.png)
 
 6.     如果我们不使用累加器，关注大数据集的测试用例场景，我们有其他的方法实现吗？
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image006.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/106.png)
 
 7.     结果显示，使用numpy并没有更快，看来我们的数据集并不大。如果我们数据集没有那么大，numpy是否还有优势，如果数据集很小，是不是有其他方法？
 
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image007.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/107.png)
 
 8.     关注内存使用，这个算法内存使用在18M左右，有什么实现方法是我们能减少的吗
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image008.png)
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image009.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/108.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/109.png)
 
 9.     这个算法有问题，输入是1，2，3，4时，输出不是1，3，4，10，而是0，1，3，6，10
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image010.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/110.png)
 
 
 10.   能给代码加注释并说明吗？包括时间复杂度和空间复杂度？
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image011.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/111.png)
 
 
 11.   能给这个函数编写测试函数吗？
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image012.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/112.png)
 
 12.   测试这个函数并且回显
-![](https://github.com/SunXiaoXiang/gpt/blob/main/clip_image013.png)
+![](https://github.com/SunXiaoXiang/gpt/blob/main/113.png)
